@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-15T19:24:21+00:00",
+  "last_attempt_at": "2026-12-16T11:40:05+00:00",
   "state": "partial",
   "last_complete_at": null,
   "sources": [
@@ -14,7 +14,7 @@
       "phase": "supplement",
       "state": "error",
       "url": "http://hxu.rocks/publication.html",
-      "detail": "HTTP 429"
+      "detail": "TimeoutError"
     },
     {
       "source": "北京大学 · EPIC Lab",
@@ -28,17 +28,14 @@
       "phase": "supplement",
       "state": "error",
       "url": "https://www.mvig.org/publications.html",
-      "detail": "HTTP 429"
+      "detail": "TimeoutError"
     },
     {
       "source": "Stanford IPRL",
       "phase": "supplement",
-      "state": "ok",
-      "count": 0,
-      "new_count": 0,
-      "matched_count": 0,
+      "state": "error",
       "url": "https://iprl.stanford.edu/publications.html",
-      "detail": "第二步：机构补充（近 30 天）；新增 0 条，已收录关联 0 条"
+      "detail": "HTTP 429"
     },
     {
       "source": "OpenDriveLab",
@@ -59,10 +56,10 @@
       "phase": "supplement",
       "state": "ok",
       "count": 6,
-      "new_count": 2,
-      "matched_count": 4,
+      "new_count": 0,
+      "matched_count": 6,
       "url": "https://bair.berkeley.edu/blog/feed.xml",
-      "detail": "第二步：机构补充（近 30 天）；新增 2 条，已收录关联 4 条"
+      "detail": "第二步：机构补充（近 30 天）；新增 0 条，已收录关联 6 条"
     },
     {
       "source": "NVIDIA Research",
@@ -139,8 +136,9 @@
         "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026"
       ],
       "first_seen_at": "2026-12-15T19:24:21+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
-      "content_changed_at": "2026-12-15T19:24:21+00:00"
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
+      "content_changed_at": "2026-12-15T19:24:21+00:00",
+      "official_sources": []
     },
     {
       "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
@@ -160,8 +158,9 @@
         "https://bair.berkeley.edu/blog/2026/12/13/fdfo"
       ],
       "first_seen_at": "2026-12-15T19:24:21+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
-      "content_changed_at": "2026-12-15T19:24:21+00:00"
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
+      "content_changed_at": "2026-12-15T19:24:21+00:00",
+      "official_sources": []
     },
     {
       "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
@@ -5014,7 +5013,7 @@
         "https://research.nvidia.com/publication/2026-11_coherent-moment-propagation-epistemic-uncertainty-pre-trained-robot-policies"
       ],
       "first_seen_at": "2026-12-14T13:50:37+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
       "content_changed_at": "2026-12-14T13:50:37+00:00",
       "official_sources": []
     },
@@ -15687,7 +15686,7 @@
         "https://news.mit.edu/2026/no-gps-no-problem-1210"
       ],
       "first_seen_at": "2026-12-10T14:16:29+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
       "content_changed_at": "2026-12-10T14:16:29+00:00",
       "official_sources": []
     },
@@ -21634,7 +21633,7 @@
         "https://research.nvidia.com/publication/2026-11_doper-deep-object-pose-estimation-revisited"
       ],
       "first_seen_at": "2026-12-09T11:01:56+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
       "content_changed_at": "2026-12-09T11:01:56+00:00",
       "official_sources": []
     },
@@ -36802,7 +36801,7 @@
         "https://bair.berkeley.edu/blog/2026/12/05/fantasticml"
       ],
       "first_seen_at": "2026-12-06T07:13:30+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
       "content_changed_at": "2026-12-06T07:13:30+00:00",
       "official_sources": []
     },
@@ -36826,7 +36825,7 @@
         "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026"
       ],
       "first_seen_at": "2026-12-06T07:13:30+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
       "content_changed_at": "2026-12-06T07:13:30+00:00",
       "official_sources": []
     },
@@ -36848,7 +36847,7 @@
         "https://bair.berkeley.edu/blog/2026/12/02/peel"
       ],
       "first_seen_at": "2026-12-06T07:13:30+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
       "content_changed_at": "2026-12-06T07:13:30+00:00",
       "official_sources": []
     },
@@ -37018,7 +37017,7 @@
         "https://research.nvidia.com/publication/2026-12_roboline-learning-interaction-aware-navigation-egocentric-human-videos"
       ],
       "first_seen_at": "2026-12-05T07:26:54+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
       "content_changed_at": "2026-12-05T07:26:54+00:00",
       "rating": {
         "score": 50,
@@ -57507,7 +57506,7 @@
         "https://bair.berkeley.edu/blog/2026/12/03/fcs2"
       ],
       "first_seen_at": "2026-12-02T21:33:43+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
       "content_changed_at": "2026-12-02T21:33:43+00:00",
       "official_sources": []
     },
@@ -57529,7 +57528,7 @@
         "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
       ],
       "first_seen_at": "2026-12-02T21:33:43+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
       "content_changed_at": "2026-12-02T21:33:43+00:00",
       "official_sources": []
     },
@@ -79999,7 +79998,7 @@
         "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118"
       ],
       "first_seen_at": "2026-11-27T05:53:40+00:00",
-      "last_seen_at": "2026-12-15T19:24:21+00:00",
+      "last_seen_at": "2026-12-16T11:40:05+00:00",
       "content_changed_at": "2026-11-27T05:53:40+00:00",
       "official_sources": []
     },
@@ -135271,7 +135270,7 @@
   "daily_editions": [
     {
       "date": "2026-12-16",
-      "generated_at": "2026-12-15T19:24:21+00:00",
+      "generated_at": "2026-12-16T11:40:05+00:00",
       "items": [
         {
           "id": "arxiv:2611.22994",
